@@ -1,0 +1,197 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#0b0b0b;
+color:#fff;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+padding:30px;
+}
+
+.logo{
+text-align:center;
+margin-bottom:25px;
+}
+
+.logo img{
+    width:350px;
+    height:auto;
+    display:block;
+    margin:auto;
+}
+
+h1{
+text-align:center;
+font-size:42px;
+color:#ff9800;
+letter-spacing:3px;
+}
+
+h3{
+text-align:center;
+color:#ccc;
+margin-bottom:25px;
+}
+
+.verify{
+background:#1b5e20;
+padding:15px;
+text-align:center;
+border-radius:10px;
+font-size:20px;
+font-weight:bold;
+margin-bottom:25px;
+}
+
+.card{
+background:#181818;
+border:2px solid #ff9800;
+border-radius:15px;
+padding:25px;
+box-shadow:0 0 20px rgba(255,152,0,.25);
+}
+
+.card h2{
+text-align:center;
+color:#ff9800;
+margin-bottom:10px;
+}
+
+.card p{
+text-align:center;
+margin-bottom:20px;
+font-size:18px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+table td{
+padding:12px;
+border-bottom:1px solid #333;
+}
+
+table tr:hover{
+background:#222;
+}
+
+.warranty{
+margin-top:25px;
+background:#181818;
+padding:20px;
+border-radius:10px;
+text-align:center;
+border-left:5px solid #ff9800;
+}
+
+.warranty h2{
+color:#ff9800;
+margin-bottom:10px;
+}
+
+.contact{
+margin-top:25px;
+background:#181818;
+padding:20px;
+border-radius:10px;
+line-height:2;
+border-left:5px solid #ff9800;
+}
+
+.contact h2{
+color:#ff9800;
+margin-bottom:15px;
+text-align:center;
+}
+
+@media(max-width:768px){
+
+.container{
+padding:15px;
+}
+
+.logo img{
+width:110px;
+}
+
+h1{
+font-size:
+  .serial-box{
+background:#111;
+border:2px solid #ff9800;
+padding:20px;
+border-radius:15px;
+margin:25px 0;
+text-align:center;
+box-shadow:0 0 25px rgba(255,152,0,.35);
+animation:fadeIn 1s ease;
+}
+
+.serial-box h2{
+color:#ff9800;
+margin-bottom:15px;
+letter-spacing:2px;
+}
+
+.serial{
+background:#000;
+padding:15px;
+border-radius:10px;
+font-size:20px;
+margin-bottom:15px;
+border:1px solid #444;
+}
+
+.status{
+background:#0d6b2f;
+padding:15px;
+border-radius:10px;
+font-size:18px;
+font-weight:bold;
+color:#fff;
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+.certificate{
+background:#121212;
+border:2px solid #ff9800;
+border-radius:15px;
+padding:25px;
+margin-top:25px;
+text-align:center;
+box-shadow:0 0 20px rgba(255,152,0,.25);
+}
+
+.certificate h2{
+color:#ff9800;
+margin-bottom:15px;
+}
+
+.certificate p{
+margin:10px 0;
+font-size:18px;
+}
+
+.verified{
+color:#00e676;
+font-weight:bold;
+font-size:20px;
+}
